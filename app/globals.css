@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground: #171717;
+  --background: #ffffff;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+/* Custom orb styles */
+.orb-shadow {
+  box-shadow: 
+    0 0 20px rgba(22, 163, 74, 0.3),
+    0 0 40px rgba(22, 163, 74, 0.15),
+    0 0 60px rgba(22, 163, 74, 0.08);
+}
+
+.orb-active-shadow {
+  box-shadow: 
+    0 0 30px rgba(22, 163, 74, 0.5),
+    0 0 60px rgba(22, 163, 74, 0.3),
+    0 0 100px rgba(22, 163, 74, 0.15);
+}
+
+/* Gradient backgrounds */
+.gradient-forest {
+  background: linear-gradient(135deg, #16a34a 0%, #15803d 50%, #166534 100%);
+}
+
+.gradient-mint {
+  background: linear-gradient(135deg, #f0fdfa 0%, #ccfbf1 100%);
+}
